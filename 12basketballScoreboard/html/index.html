@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Basketball scoreboard</title>
+</head>
+<body>
+    <div class="container">
+        <div class="home">
+            <div class="board-holder">
+                <p id="board-points-home">
+                    2
+                </p>
+            </div>
+            <div class="button-holder">
+                <button type="button" onclick="plusOneHome()">+1</button>
+                <button type="button" onclick="plusTwoHome()">+2</button>
+                <button type="button" onclick="plusThreeHome()">+3</button>
+            </div>
+        </div>
+        <div class="guests">
+            <div class="board-holder">
+                <p id="board-points-guests">
+                    2
+                </p>
+            </div>
+            <div class="button-holder">
+                <button type="button" onclick="plusOneGuests()">+1</button>
+                <button type="button" onclick="plusTwoGuests()">+2</button>
+                <button type="button" onclick="plusThreeGuests()">+3</button>
+            </div>
+        </div>
+        <div class="new-rules">
+            <button type="button" class="btn new-game-btn" onclick="newGame()">New game</button>
+            <button type="button" class="btn stop-game-btn" onclick="stopTimer()">Stop time</button>
+            <button type="button" class="btn reset-game-btn" onclick="resetTimer()">Reset time</button>
+        </div>
+    </div>
+
+
+    <script src="../js/index.js"></script>
+</body>
+</html>

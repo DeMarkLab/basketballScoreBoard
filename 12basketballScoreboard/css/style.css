@@ -1,0 +1,90 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+
+}
+.container{
+    min-width: none;
+    margin: 15px auto;
+    border: 1px solid #000;
+    border-radius: 10px;
+    padding: 36px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+}
+.home{
+    border: 1px solid #000;
+    border-radius: 2px;
+    height: 200px;
+    width: 200px;
+    padding: 10px;
+}
+.guests{
+    border: 1px solid #000;
+    border-radius: 2px;
+    height: 200px;
+    width: 200px;
+    padding: 10px;
+}
+.board-holder{
+    border: 1px solid #000;
+    border-radius: 2px;
+    height: 100px;
+    width: 100px;
+    margin: 5px auto;
+    text-align: center;
+    background-color: #1a1a1a;
+    color: #ddd;
+    font-size: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 42px;
+    font-weight: 700;
+}
+.button-holder{
+    /*border: 1px solid #000;*/
+    border-radius: 2px;
+    margin: 25px auto;
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 22px;
+}
+.button-holder > button{
+    padding: 5px 12.5px;
+    background-color: darkred;
+    color: #ddd;
+    font-size: 22px;
+}
+.button-holder > button:hover{
+    border: 2px darkred solid;
+    background-color: rgb(173, 0, 0);
+    font-size: 22px;
+}
+.new-rules{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.btn{
+    width: 100px;
+    padding: 15px 25px;
+    color: #fff;
+    font-weight: bold;
+}
+.btn:hover{
+    box-shadow: 2px 2px 2px #000;
+}
+.new-game-btn{
+    background-color: darkgreen;
+}
+.stop-game-btn{
+    background-color: rgb(255, 0, 0);
+}
+.reset-game-btn{
+    background-color: darkblue;
+}
